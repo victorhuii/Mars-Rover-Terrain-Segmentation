@@ -1,0 +1,4 @@
+{
+  "name": "mars-rover-terrain-segmentation",
+  "pages_build_output_dir": "frontend/dist"
+}
