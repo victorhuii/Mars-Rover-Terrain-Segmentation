@@ -1,7 +1,7 @@
 # MarsTerrain — Mars Rover Terrain Segmentation
 
 <!-- project-navigation:start -->
-[Architecture](docs/architecture.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/portfolio.md) · [Demo and deployment](docs/DEPLOYMENT.md)
+[Architecture](docs/architecture.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/portfolio.md) · [Demo and deployment](docs/DEPLOYMENT.md) · [Open demo](https://mars-rover-terrain-segmentation.pages.dev)
 <!-- project-navigation:end -->
 
 Rover teams need to understand whether a landscape is made up of loose soil, sand, exposed bedrock or large rocks. MarsTerrain explores that problem with a trained semantic-segmentation model and an interactive image lab. It is a research demonstration, not a rover navigation or safety system.
